@@ -6,7 +6,6 @@ An interactive Sales Analysis Dashboard created using Microsoft Power BI and Exc
 ## 🛠️ Tools Used
 - Microsoft Power BI
 - Microsoft Excel
-- Power Query
 
 ## 📈 Dashboard Features
 - Category-wise Profit Analysis (Pie Chart)
